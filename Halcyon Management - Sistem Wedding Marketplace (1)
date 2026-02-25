@@ -1,0 +1,2159 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://b0mHHiuphJ46vkg:toFDgQmJAidFzTk@localhost:21839/storage/emulated/0/uaua/index.html
+Subject: Halcyon Management - Sistem Wedding Marketplace
+Date: Wed, 25 Feb 2026 17:41:45 +0700
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--7btxaPCg311TQNCpMPY3ODEMtPj5sR0au8WJn8x3wa----"
+
+
+------MultipartBoundary--7btxaPCg311TQNCpMPY3ODEMtPj5sR0au8WJn8x3wa----
+Content-Type: text/html
+Content-ID: <frame-4F2ACA75CB32F75B4398CF655CB72176@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://b0mHHiuphJ46vkg:toFDgQmJAidFzTk@localhost:21839/storage/emulated/0/uaua/index.html
+
+<!DOCTYPE html><html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-cfe48126-356c-4c8e-879f-cfaf27ade85e@mhtml.blink" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halcyon Management - Sistem Wedding Marketplace</title>
+    
+</head>
+<body>
+    <div class="bg-animation"></div>
+    
+    <button class="menu-toggle">☰</button>
+
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">👑 Halcyon</div>
+                <div class="sidebar-subtitle">Wedding Management System</div>
+            </div>
+            
+            <nav class="nav-menu">
+                <div class="nav-section">Dashboard</div>
+                <div class="nav-item">
+                    <button class="nav-link active">
+                        <span class="nav-icon">🏰</span>
+                        Executive Overview
+                    </button>
+                </div>
+                
+                <div class="nav-section">Ekosistem Layanan</div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">💒</span>
+                        Kategori Jasa Wedding
+                    </button>
+                </div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">👔</span>
+                        Manajemen Vendor
+                    </button>
+                </div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">✨</span>
+                        Fitur Aplikasi
+                    </button>
+                </div>
+                
+                <div class="nav-section">Transaksi &amp; Keuangan</div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">💳</span>
+                        Metode Pembayaran
+                    </button>
+                </div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">🔐</span>
+                        Sistem Escrow
+                    </button>
+                </div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">💰</span>
+                        Struktur Biaya
+                    </button>
+                </div>
+                
+                <div class="nav-section">Legal &amp; Security</div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">⚖️</span>
+                        Legal Foundation
+                    </button>
+                </div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">🛡️</span>
+                        Security Architecture
+                    </button>
+                </div>
+                
+                <div class="nav-section">Operasional</div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">🔄</span>
+                        Alur Kerja Sistem
+                    </button>
+                </div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">⚔️</span>
+                        Penyelesaian Sengketa
+                    </button>
+                </div>
+                
+                <div class="nav-section">Launch</div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">📅</span>
+                        Timeline &amp; Budget
+                    </button>
+                </div>
+                <div class="nav-item">
+                    <button class="nav-link">
+                        <span class="nav-icon">✅</span>
+                        Pre-Launch Checklist
+                    </button>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Section: Overview -->
+            <section id="overview" class="content-section active">
+                <div class="section-header">
+                    <h1 class="section-title">Halcyon Management</h1>
+                    <p class="section-desc">Executive Dashboard - Wedding Marketplace Ecosystem</p>
+                </div>
+
+                <div class="highlight-box gold">
+                    <strong>👑 Visi Halcyon:</strong> Menjadi platform wedding terlengkap di Indonesia yang menghubungkan calon pengantin dengan vendor berkualitas dalam ekosistem yang aman, transparan, dan terpercaya dengan sistem escrow yang melindungi kedua belah pihak.
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">15+</div>
+                        <div class="stat-label">Kategori Jasa</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">4</div>
+                        <div class="stat-label">Tier Vendor</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">8</div>
+                        <div class="stat-label">Metode Pembayaran</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label">Escrow Protected</div>
+                    </div>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 25%;" id="main-progress"></div>
+                </div>
+                <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">
+                    Development Progress: <span id="progress-text">25%</span> Complete
+                </p>
+
+                <div class="card-grid">
+                    <div class="card" style="cursor: pointer;">
+                        <div class="card-icon">💐</div>
+                        <div class="card-title">Layanan Wedding</div>
+                        <div class="card-text">15+ kategori jasa dari venue hingga honeymoon planner, semua dalam satu platform.</div>
+                        <span class="card-tag gold">Core Business</span>
+                    </div>
+                    
+                    <div class="card" style="cursor: pointer;">
+                        <div class="card-icon">🌟</div>
+                        <div class="card-title">Vendor Ecosystem</div>
+                        <div class="card-text">Sistem tiering Bronze-Silver-Gold-Platinum dengan verifikasi ketat dan quality control.</div>
+                        <span class="card-tag important">Verified Only</span>
+                    </div>
+                    
+                    <div class="card" style="cursor: pointer;">
+                        <div class="card-icon">💎</div>
+                        <div class="card-title">Secure Payment</div>
+                        <div class="card-text">Multi-payment gateway dengan escrow system yang melindungi transaksi hingga Rp 1 Miliar.</div>
+                        <span class="card-tag urgent">Bank Grade</span>
+                    </div>
+                    
+                    <div class="card" style="cursor: pointer;">
+                        <div class="card-icon">🚀</div>
+                        <div class="card-title">Smart Features</div>
+                        <div class="card-text">AI matching, wedding checklist, budget tracker, dan virtual tour venue.</div>
+                        <span class="card-tag done">Tech-Forward</span>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Quick Navigation</h3>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-check">→</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Lihat Semua Kategori Jasa</div>
+                            <div class="feature-desc">Jelajahi 15+ layanan wedding yang tersedia di platform</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">→</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Pahami Sistem Escrow</div>
+                            <div class="feature-desc">Pelajari cara kerja perlindungan pembayaran 100%</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">→</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Timeline Development</div>
+                            <div class="feature-desc">Rencana 6 bulan untuk launch Halcyon Management</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Services -->
+            <section id="services" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Kategori Jasa Wedding</h1>
+                    <p class="section-desc">Ekosistem Lengkap Layanan Pernikahan</p>
+                </div>
+
+                <div class="highlight-box">
+                    <strong>💡 Konsep Halcyon:</strong> Semua kebutuhan wedding dalam satu platform. Dari persiapan awal hingga honeymoon, semua tersedia dengan sistem escrow yang sama.
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">🏛️ Venue &amp; Lokasi</h3>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🏰</div>
+                        <div class="service-name">Wedding Venue</div>
+                        <div class="service-desc">Hotel ballroom, convention center, outdoor garden, beach wedding</div>
+                        <div class="service-price">Start from Rp 50jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🏡</div>
+                        <div class="service-name">Private Villa</div>
+                        <div class="service-desc">Intimate wedding di villa pribadi dengan kapasitas 50-200 orang</div>
+                        <div class="service-price">Start from Rp 30jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">⛪</div>
+                        <div class="service-name">House of Worship</div>
+                        <div class="service-desc">Gereja, masjid, vihara, pura untuk ceremony sakral</div>
+                        <div class="service-price">Start from Rp 5jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🌿</div>
+                        <div class="service-name">Outdoor &amp; Garden</div>
+                        <div class="service-desc">Taman, kebun raya, rooftop dengan view kota</div>
+                        <div class="service-price">Start from Rp 25jt</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">📸 Dokumentasi &amp; Media</h3>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">📷</div>
+                        <div class="service-name">Wedding Photography</div>
+                        <div class="service-desc">Dokumentasi foto pre-wedding, ceremony, dan reception</div>
+                        <div class="service-price">Start from Rp 8jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎥</div>
+                        <div class="service-name">Videography</div>
+                        <div class="service-desc">Cinematic video, same-day edit, highlight reel</div>
+                        <div class="service-price">Start from Rp 10jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎬</div>
+                        <div class="service-name">Live Streaming</div>
+                        <div class="service-desc">Streaming untuk tamu undangan virtual, multi-platform</div>
+                        <div class="service-price">Start from Rp 5jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📱</div>
+                        <div class="service-name">Wedding Website</div>
+                        <div class="service-desc">Custom website undangan digital dengan RSVP management</div>
+                        <div class="service-price">Start from Rp 2jt</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">💄 Beauty &amp; Fashion</h3>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">💋</div>
+                        <div class="service-name">Makeup Artist</div>
+                        <div class="service-desc">Profesional MUA untuk bride, groom, dan family</div>
+                        <div class="service-price">Start from Rp 3jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">👗</div>
+                        <div class="service-name">Bridal Boutique</div>
+                        <div class="service-desc">Sewa gaun pengantin, kebaya, suit, dress code family</div>
+                        <div class="service-price">Start from Rp 5jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">💇</div>
+                        <div class="service-name">Hair Stylist</div>
+                        <div class="service-desc">Hairdo specialist untuk wedding dan pre-wedding</div>
+                        <div class="service-price">Start from Rp 1.5jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">✨</div>
+                        <div class="service-name">Henna Artist</div>
+                        <div class="service-desc">Tukang henna profesional untuk acara siraman/midodareni</div>
+                        <div class="service-price">Start from Rp 500rb</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">🎨 Dekorasi &amp; Tema</h3>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🌸</div>
+                        <div class="service-name">Floral Design</div>
+                        <div class="service-desc">Dekorasi bunga segar, artificial, bridal bouquet</div>
+                        <div class="service-price">Start from Rp 10jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎭</div>
+                        <div class="service-name">Thematic Decoration</div>
+                        <div class="service-desc">Rustic, vintage, modern, traditional, fantasy themes</div>
+                        <div class="service-price">Start from Rp 15jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">💡</div>
+                        <div class="service-name">Lighting &amp; Sound</div>
+                        <div class="service-desc">Stage lighting, LED wall, sound system, DJ equipment</div>
+                        <div class="service-price">Start from Rp 8jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎪</div>
+                        <div class="service-name">Tent &amp; Canopy</div>
+                        <div class="service-desc">Tenda pernikahan, AC, flooring, panggung</div>
+                        <div class="service-price">Start from Rp 20jt</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">🎵 Entertainment</h3>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🎼</div>
+                        <div class="service-name">Wedding Band</div>
+                        <div class="service-desc">Band akustik, jazz, orchestra untuk reception</div>
+                        <div class="service-price">Start from Rp 8jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎤</div>
+                        <div class="service-name">MC &amp; Host</div>
+                        <div class="service-desc">Master of ceremony bilingual, entertainer, comedian</div>
+                        <div class="service-price">Start from Rp 5jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎧</div>
+                        <div class="service-name">DJ &amp; Sound System</div>
+                        <div class="service-desc">DJ profesional dengan equipment lengkap</div>
+                        <div class="service-price">Start from Rp 6jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎭</div>
+                        <div class="service-name">Traditional Dance</div>
+                        <div class="service-desc">Tari tradisional, modern dance, flashmob</div>
+                        <div class="service-price">Start from Rp 3jt</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">🍽️ Catering &amp; Cake</h3>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🍽️</div>
+                        <div class="service-name">Wedding Catering</div>
+                        <div class="service-desc">Buffet, sit-down dinner, food stall, international cuisine</div>
+                        <div class="service-price">Start from Rp 150rb/pax</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎂</div>
+                        <div class="service-name">Wedding Cake</div>
+                        <div class="service-desc">Custom tier cake, dessert table, sweet corner</div>
+                        <div class="service-price">Start from Rp 3jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">☕</div>
+                        <div class="service-name">Coffee &amp; Tea Bar</div>
+                        <div class="service-desc">Barista station, specialty coffee, tea ceremony</div>
+                        <div class="service-price">Start from Rp 2jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🍸</div>
+                        <div class="service-name">Cocktail &amp; Bar</div>
+                        <div class="service-desc">Mixologist, mocktail bar, wine service</div>
+                        <div class="service-price">Start from Rp 5jt</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">✈️ Honeymoon &amp; Travel</h3>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🏝️</div>
+                        <div class="service-name">Honeymoon Package</div>
+                        <div class="service-desc">Paket bulan madu domestik &amp; internasional</div>
+                        <div class="service-price">Start from Rp 10jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🚗</div>
+                        <div class="service-name">Wedding Car</div>
+                        <div class="service-desc">Sewa mobil pengantin: Rolls Royce, Mercedes, classic car</div>
+                        <div class="service-price">Start from Rp 5jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📋</div>
+                        <div class="service-name">Wedding Organizer</div>
+                        <div class="service-desc">Full planning, partial planning, day-of coordination</div>
+                        <div class="service-price">Start from Rp 10jt</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎁</div>
+                        <div class="service-name">Wedding Souvenir</div>
+                        <div class="service-desc">Custom merchandise, hampers, door gifts</div>
+                        <div class="service-price">Start from Rp 5rb/pcs</div>
+                    </div>
+                </div>
+
+                <div class="highlight-box success">
+                    <strong>✅ Total:</strong> 15+ kategori utama dengan 50+ sub-kategori jasa. Semua vendor terverifikasi dan dilindungi sistem escrow Halcyon.
+                </div>
+            </section>
+
+            <!-- Section: Vendors -->
+            <section id="vendors" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Manajemen Vendor</h1>
+                    <p class="section-desc">Sistem Tiering &amp; Verifikasi Halcyon</p>
+                </div>
+
+                <div class="highlight-box">
+                    <strong>🎯 Konsep Tiering:</strong> Semakin tinggi tier, semakin besar exposure dan trust. Vendor bisa naik tier dengan performa baik dan verifikasi tambahan.
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Sistem Tier Vendor</h3>
+                <div class="tier-container">
+                    <div class="tier-card">
+                        <div class="tier-name" style="color: #cd7f32;">BRONZE</div>
+                        <div class="tier-commission">15%</div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1rem;">Komisi Platform</div>
+                        <ul class="tier-features">
+                            <li>Verifikasi KTP &amp; NIB</li>
+                            <li>Max 10 portofolio</li>
+                            <li>Response time 24 jam</li>
+                            <li>Standard listing</li>
+                            <li>Email support</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tier-card">
+                        <div class="tier-name" style="color: #c0c0c0;">SILVER</div>
+                        <div class="tier-commission">12%</div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1rem;">Komisi Platform</div>
+                        <ul class="tier-features">
+                            <li>Semua fitur Bronze</li>
+                            <li>Verifikasi telepon</li>
+                            <li>Max 25 portofolio</li>
+                            <li>Response time 12 jam</li>
+                            <li>Priority listing</li>
+                            <li>Chat support</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tier-card popular">
+                        <div class="tier-badge">POPULAR</div>
+                        <div class="tier-name" style="color: var(--gold);">GOLD</div>
+                        <div class="tier-commission">10%</div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1rem;">Komisi Platform</div>
+                        <ul class="tier-features">
+                            <li>Semua fitur Silver</li>
+                            <li>Verifikasi fisik lokasi</li>
+                            <li>Unlimited portofolio</li>
+                            <li>Response time 6 jam</li>
+                            <li>Featured listing</li>
+                            <li>Dedicated manager</li>
+                            <li>Analytics dashboard</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tier-card">
+                        <div class="tier-name" style="color: #e5e4e2;">PLATINUM</div>
+                        <div class="tier-commission">8%</div>
+                        <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1rem;">Komisi Platform</div>
+                        <ul class="tier-features">
+                            <li>Semua fitur Gold</li>
+                            <li>Legal audit tahunan</li>
+                            <li>Instant booking</li>
+                            <li>Response time 1 jam</li>
+                            <li>Homepage featured</li>
+                            <li>24/7 priority support</li>
+                            <li>API integration</li>
+                            <li>Co-marketing budget</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Proses Verifikasi Vendor</h3>
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Step 1</div>
+                        <div class="timeline-title">Registrasi Online</div>
+                        <div class="timeline-desc">
+                            Vendor mengisi form lengkap dengan data bisnis, upload KTP, NIB/SIUP, dan NPWP. Sistem otomatis cek duplikasi dan blacklist database.
+                        </div>
+                    </div>
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Step 2</div>
+                        <div class="timeline-title">Dokumen Review</div>
+                        <div class="timeline-desc">
+                            Tim legal Halcyon verifikasi keaslian dokumen dalam 2x24 jam. Cross-check dengan database resmi pemerintah (OSS, DJP).
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Step 3</div>
+                        <div class="timeline-title">Interview Video</div>
+                        <div class="timeline-desc">
+                            Video call 15 menit dengan team curator untuk memahami kualitas layanan, pengalaman, dan kesesuaian dengan standar Halcyon.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Step 4</div>
+                        <div class="timeline-title">Site Visit (Gold+)</div>
+                        <div class="timeline-desc">
+                            Untuk tier Gold dan Platinum, tim Halcyon melakukan kunjungan fisik ke lokasi bisnis untuk verifikasi portfolio dan fasilitas.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Step 5</div>
+                        <div class="timeline-title">Training &amp; Onboarding</div>
+                        <div class="timeline-desc">
+                            Vendor wajib menyelesaikan modul training online tentang penggunaan platform, etika komunikasi, dan SOP penanganan dispute.
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Vendor Dashboard Features</h3>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-check">📊</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Real-time Analytics</div>
+                            <div class="feature-desc">Lihat profile views, inquiry rate, conversion rate, dan revenue dashboard</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">💬</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Unified Inbox</div>
+                            <div class="feature-desc">Kelola semua chat dari calon klien dalam satu interface dengan template response</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">📅</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Smart Calendar</div>
+                            <div class="feature-desc">Integrasi Google/Outlook calendar dengan blocking otomatis saat booked</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">💰</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Escrow Management</div>
+                            <div class="feature-desc">Pantau status pembayaran, request milestone release, dan withdrawal history</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">⭐</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Review Management</div>
+                            <div class="feature-desc">Respon review klien, laporkan review palsu, dan lihat trend rating</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">🎯</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Lead Matching</div>
+                            <div class="feature-desc">AI-powered lead recommendation berdasarkan availability dan expertise</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Features -->
+            <section id="features" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Fitur Aplikasi</h1>
+                    <p class="section-desc">Fitur Lengkap Halcyon Management</p>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">🤖 Fitur AI &amp; Smart Technology</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">🎯</div>
+                        <div class="card-title">AI Vendor Matching</div>
+                        <div class="card-text">
+                            Algoritma machine learning mencocokkan vendor dengan klien berdasarkan budget, style preference, lokasi, dan availability dengan akurasi 85%.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">💰</div>
+                        <div class="card-title">Smart Budget Planner</div>
+                        <div class="card-text">
+                            AI membantu alokasi budget optimal berdasarkan data rata-rata pasar. Prediksi total cost dengan variance ±10%.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📅</div>
+                        <div class="card-title">Date Optimizer</div>
+                        <div class="card-text">
+                            Rekomendasi tanggal terbaik berdasarkan harga vendor (low season), cuaca historis, dan hindari tanggal merah padat.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🎨</div>
+                        <div class="card-title">Style Visualizer</div>
+                        <div class="card-text">
+                            AR/VR preview dekorasi dan tema wedding di venue pilihan sebelum booking. Integration dengan 3D modeling.
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">📱 Core App Features</h3>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Wedding Checklist Interactive</div>
+                            <div class="feature-desc">Timeline planning 12-18 bulan dengan reminder otomatis dan progress tracking. Integrasi dengan vendor booking status.</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Guest List Manager</div>
+                            <div class="feature-desc">Kelola daftar tamu dengan RSVP online, meal preference, seating arrangement tool, dan plus-one management.</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Virtual Venue Tour</div>
+                            <div class="feature-desc">360° virtual tour venue dengan fitur measurement tool dan capacity simulator.</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">In-app Messaging</div>
+                            <div class="feature-desc">Chat terenkripsi dengan vendor, auto-translate untuk vendor internasional, dan share file attachment.</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Contract Digital</div>
+                            <div class="feature-desc">E-signature integration, contract template legally vetted, dan automated milestone reminder.</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Wedding Website Builder</div>
+                            <div class="feature-desc">Drag-and-drop website builder dengan tema premium, RSVP integration, dan gift registry.</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Live Countdown &amp; Widget</div>
+                            <div class="feature-desc">Home screen widget countdown, lock screen notification, dan D-day live update.</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Emergency SOS</div>
+                            <div class="feature-desc">Tombol darurat 24/7 untuk vendor no-show atau krisis hari-H dengan backup vendor network.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">💎 Premium Features (Subscription)</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">👑</div>
+                        <div class="card-title">Halcyon Concierge</div>
+                        <div class="card-text">
+                            Dedicated wedding planner virtual yang membantu dari planning hingga D-day. Include 1-on-1 consultation dan priority vendor access.
+                        </div>
+                        <span class="card-tag gold">Rp 5jt/bulan</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🛡️</div>
+                        <div class="card-title">Wedding Insurance</div>
+                        <div class="card-text">
+                            Asuransi all-risk cover pembatalan force majeure, vendor bankruptcy, dan equipment damage. Coverage hingga Rp 500 juta.
+                        </div>
+                        <span class="card-tag gold">2% dari total budget</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🎁</div>
+                        <div class="card-title">Cash Registry</div>
+                        <div class="card-text">
+                            Sistem angpao digital dengan transfer langsung ke rekening pengantin. Include thank you card auto-generate.
+                        </div>
+                        <span class="card-tag">1.5% fee</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📹</div>
+                        <div class="card-title">Same-Day Edit Express</div>
+                        <div class="card-text">
+                            Video highlight 3 menit ready dalam 3 jam setelah ceremony untuk screen reception atau social media.
+                        </div>
+                        <span class="card-tag gold">Add-on service</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Payment -->
+            <section id="payment" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Metode Pembayaran</h1>
+                    <p class="section-desc">Sistem Pembayaran Lengkap &amp; Aman</p>
+                </div>
+
+                <div class="highlight-box gold">
+                    <strong>💎 Halcyon Payment Guarantee:</strong> Semua transaksi dilindungi escrow. Dana klien aman sampai vendor menyelesaikan pekerjaan sesuai kontrak.
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">💳 Kartu Kredit/Debit</h3>
+                <div class="payment-grid">
+                    <div class="payment-method">
+                        <div class="payment-icon">💳</div>
+                        <div class="payment-name">Visa</div>
+                        <div class="payment-fee">Fee 2.9%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🅼</div>
+                        <div class="payment-name">Mastercard</div>
+                        <div class="payment-fee">Fee 2.9%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">💎</div>
+                        <div class="payment-name">JCB</div>
+                        <div class="payment-fee">Fee 3.2%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🇮🇩</div>
+                        <div class="payment-name">GPN</div>
+                        <div class="payment-fee">Fee 1.5%</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">🏦 Virtual Account &amp; Transfer</h3>
+                <div class="payment-grid">
+                    <div class="payment-method">
+                        <div class="payment-icon">🏧</div>
+                        <div class="payment-name">BCA Virtual</div>
+                        <div class="payment-fee">Fee Rp 4.000</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🏧</div>
+                        <div class="payment-name">Mandiri Virtual</div>
+                        <div class="payment-fee">Fee Rp 4.000</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🏧</div>
+                        <div class="payment-name">BNI Virtual</div>
+                        <div class="payment-fee">Fee Rp 4.000</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🏧</div>
+                        <div class="payment-name">BRI Virtual</div>
+                        <div class="payment-fee">Fee Rp 4.000</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🏪</div>
+                        <div class="payment-name">Alfa/Indomaret</div>
+                        <div class="payment-fee">Fee Rp 5.000</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">📱 E-Wallet &amp; QRIS</h3>
+                <div class="payment-grid">
+                    <div class="payment-method">
+                        <div class="payment-icon">🟢</div>
+                        <div class="payment-name">GoPay</div>
+                        <div class="payment-fee">Fee 2%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🔵</div>
+                        <div class="payment-name">OVO</div>
+                        <div class="payment-fee">Fee 2%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🟣</div>
+                        <div class="payment-name">DANA</div>
+                        <div class="payment-fee">Fee 2%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🔴</div>
+                        <div class="payment-name">LinkAja</div>
+                        <div class="payment-fee">Fee 2%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">⚡</div>
+                        <div class="payment-name">QRIS</div>
+                        <div class="payment-fee">Fee 0.7%</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🅿️</div>
+                        <div class="payment-name">PayPal</div>
+                        <div class="payment-fee">Fee 4.4%</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">💰 Buy Now Pay Later (BNPL)</h3>
+                <div class="payment-grid">
+                    <div class="payment-method">
+                        <div class="payment-icon">🛍️</div>
+                        <div class="payment-name">Kredivo</div>
+                        <div class="payment-fee">0% 3 bulan</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🛒</div>
+                        <div class="payment-name">Akulaku</div>
+                        <div class="payment-fee">0% 3 bulan</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">💳</div>
+                        <div class="payment-name">Home Credit</div>
+                        <div class="payment-fee">Cicilan 6-12 bln</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">🏦</div>
+                        <div class="payment-name">CC Cicilan</div>
+                        <div class="payment-fee">0% 3-6 bulan</div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <strong>💡 Tips Pembayaran:</strong> Gunakan Virtual Account untuk transaksi besar (di atas Rp 10 juta) untuk fee terendah. E-wallet cocok untuk deposit atau booking fee kecil.
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Struktur Pembayaran Wedding</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Tahap</th>
+                            <th>Waktu</th>
+                            <th>Nominal</th>
+                            <th>Status Escrow</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Booking Fee</td>
+                            <td>Upon contract sign</td>
+                            <td>10-20% dari total</td>
+                            <td><span class="badge badge-warning">Held</span></td>
+                        </tr>
+                        <tr>
+                            <td>Down Payment 1</td>
+                            <td>H-6 bulan</td>
+                            <td>30% dari total</td>
+                            <td><span class="badge badge-warning">Held</span></td>
+                        </tr>
+                        <tr>
+                            <td>Down Payment 2</td>
+                            <td>H-3 bulan</td>
+                            <td>30% dari total</td>
+                            <td><span class="badge badge-warning">Held</span></td>
+                        </tr>
+                        <tr>
+                            <td>Pelunasan</td>
+                            <td>H-14 hari</td>
+                            <td>Sisa 20-30%</td>
+                            <td><span class="badge badge-warning">Held</span></td>
+                        </tr>
+                        <tr>
+                            <td>Release ke Vendor</td>
+                            <td>Post-event +7 hari</td>
+                            <td>100% (minus komisi)</td>
+                            <td><span class="badge badge-success">Released</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Section: Escrow -->
+            <section id="escrow" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Sistem Escrow</h1>
+                    <p class="section-desc">Perlindungan Transaksi 100%</p>
+                </div>
+
+                <div class="highlight-box gold">
+                    <strong>🔐 Halcyon Shield:</strong> Dana Anda diamankan di rekening escrow terpisah (segregated account) yang diawasi Bank Indonesia melalui partner payment gateway berlisensi. Vendor hanya menerima pembayaran setelah pekerjaan selesai sesuai kontrak.
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Alur Escrow Halcyon</h3>
+                <div class="escrow-flow">
+                    <div class="escrow-step completed">
+                        <div class="escrow-number">1</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Deal</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Klien &amp; vendor sepakat</div>
+                    </div>
+                    <div class="escrow-arrow">→</div>
+                    <div class="escrow-step completed">
+                        <div class="escrow-number">2</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Pay</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Klien bayar ke escrow</div>
+                    </div>
+                    <div class="escrow-arrow">→</div>
+                    <div class="escrow-step active">
+                        <div class="escrow-number">3</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Work</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Vendor kerja sesuai SOW</div>
+                    </div>
+                    <div class="escrow-arrow">→</div>
+                    <div class="escrow-step">
+                        <div class="escrow-number">4</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Verify</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Klien approve hasil</div>
+                    </div>
+                    <div class="escrow-arrow">→</div>
+                    <div class="escrow-step">
+                        <div class="escrow-number">5</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Release</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Dana ke vendor</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Jaminan Halcyon Escrow</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">🛡️</div>
+                        <div class="card-title">Money-Back Guarantee</div>
+                        <div class="card-text">
+                            Jika vendor tidak datang atau menghilang, 100% dana kembali termasuk booking fee. Halcyon akan bantu carikan vendor pengganti.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⚖️</div>
+                        <div class="card-title">Milestone Protection</div>
+                        <div class="card-text">
+                            Pembayaran dilepas bertahap sesuai milestone. Jika ada milestone tidak tercapai, dana bisa dihold atau partial refund.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⏱️</div>
+                        <div class="card-title">Late Delivery Protection</div>
+                        <div class="card-text">
+                            Jika vendor terlambat deliver (misal: video edit lewat deadline), ada penalty potongan fee atau partial refund otomatis.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🔍</div>
+                        <div class="card-title">Quality Verification</div>
+                        <div class="card-text">
+                            Untuk tier Gold+, Halcyon lakukan quality check sebelum final payment release untuk memastikan standar terpenuhi.
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Skenario Penanganan</h3>
+                <ul class="interactive-list">
+                    <li class="interactive-item expanded">
+                        <button class="item-header">
+                            <span>Vendor No-Show (Tidak Datang)</span>
+                            <span class="item-icon">▼</span>
+                        </button>
+                        <div class="item-content">
+                            <div class="item-content-inner">
+                                <strong>Proses:</strong><br>
+                                1. Klien report via app emergency button (D-day)<br>
+                                2. Halcyon verify dalam 30 menit<br>
+                                3. Aktifkan backup vendor network (jika tersedia)<br>
+                                4. Full refund 100% + kompensasi Rp 5-10 juta (tergantung tier)<br>
+                                5. Vendor banned permanen + legal action<br><br>
+                                
+                                <strong>Refund Timeline:</strong> 3-5 hari kerja ke rekening sumber pembayaran.
+                            </div>
+                        </div>
+                    </li>
+                    <li class="interactive-item">
+                        <button class="item-header">
+                            <span>Hasil Tidak Sesuai Ekspektasi</span>
+                            <span class="item-icon">▼</span>
+                        </button>
+                        <div class="item-content">
+                            <div class="item-content-inner">
+                                <strong>Proses:</strong><br>
+                                1. Klien ajukan komplain dalam 48 jam post-event dengan bukti foto/video<br>
+                                2. Mediasi Halcyon hubungi vendor untuk revisi<br>
+                                3. Jika vendor setuju revisi: timeline ditentukan, escrow dihold<br>
+                                4. Jika vendor menolak/tidak respons: arbitration committee review<br>
+                                5. Keputusan: partial refund (10-50%) atau full refund jika fatal flaw<br><br>
+                                
+                                <strong>Contoh Fatal Flaw:</strong> Video hilang, foto corrupt, dekorasi roboh, makanan basi.
+                            </div>
+                        </div>
+                    </li>
+                    <li class="interactive-item">
+                        <button class="item-header">
+                            <span>Force Majeure (Bencana/Pandemi)</span>
+                            <span class="item-icon">▼</span>
+                        </button>
+                        <div class="item-content">
+                            <div class="item-content-inner">
+                                <strong>Opsi Penyelesaian:</strong><br>
+                                1. <strong>Reschedule:</strong> Pindah tanggal tanpa biaya tambahan, kontrak tetap valid<br>
+                                2. <strong>Partial Refund:</strong> Jika vendor sudah keluarkan biaya (misal: bunga sudah dibeli), refund 70-80%<br>
+                                3. <strong>Full Refund:</strong> Jika bencana terjadi sebelum vendor ada pengeluaran material<br><br>
+                                
+                                <strong>Asuransi:</strong> Dengan Halcyon Insurance, claim force majeure cover 100% termasuk biaya reschedule.
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Section: Pricing -->
+            <section id="pricing" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Struktur Biaya</h1>
+                    <p class="section-desc">Revenue Model Halcyon Management</p>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Biaya untuk Klien (Pengantin)</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">🆓</div>
+                        <div class="card-title">Free Tier</div>
+                        <div class="card-text">
+                            • Browse vendor &amp; portofolio<br>
+                            • Wedding checklist basic<br>
+                            • Guest list (max 50 tamu)<br>
+                            • Chat dengan vendor<br>
+                            • Standard support
+                        </div>
+                        <span class="card-tag done">Gratis Selamanya</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⭐</div>
+                        <div class="card-title">Premium Plan</div>
+                        <div class="card-text">
+                            • Semua fitur Free<br>
+                            • Unlimited guest list<br>
+                            • Wedding website custom domain<br>
+                            • AI matching priority<br>
+                            • Cash registry<br>
+                            • Priority customer support
+                        </div>
+                        <span class="card-tag gold">Rp 299rb/bulan</span>
+                        <span class="card-tag">atau Rp 2.99jt/tahun</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">👑</div>
+                        <div class="card-title">Concierge Service</div>
+                        <div class="card-text">
+                            • Semua fitur Premium<br>
+                            • Dedicated wedding planner<br>
+                            • Vendor curation personal<br>
+                            • On-day coordination (1 orang)<br>
+                            • Emergency 24/7 hotline<br>
+                            • Exclusive vendor discounts
+                        </div>
+                        <span class="card-tag gold">Rp 5jt/bulan</span>
+                        <span class="card-tag">min. 6 bulan</span>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Biaya untuk Vendor</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Komponen</th>
+                            <th>Bronze</th>
+                            <th>Silver</th>
+                            <th>Gold</th>
+                            <th>Platinum</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Commission per Transaction</td>
+                            <td>15%</td>
+                            <td>12%</td>
+                            <td>10%</td>
+                            <td>8%</td>
+                        </tr>
+                        <tr>
+                            <td>Monthly Subscription</td>
+                            <td>Free</td>
+                            <td>Rp 99rb</td>
+                            <td>Rp 299rb</td>
+                            <td>Rp 999rb</td>
+                        </tr>
+                        <tr>
+                            <td>Featured Listing Fee</td>
+                            <td>-</td>
+                            <td>Rp 50rb/minggu</td>
+                            <td>Included</td>
+                            <td>Included</td>
+                        </tr>
+                        <tr>
+                            <td>Withdrawal Fee</td>
+                            <td>Rp 5rb</td>
+                            <td>Rp 4rb</td>
+                            <td>Free</td>
+                            <td>Free</td>
+                        </tr>
+                        <tr>
+                            <td>Lead Generation Fee</td>
+                            <td>Rp 5rb/lead</td>
+                            <td>Rp 3rb/lead</td>
+                            <td>Rp 2rb/lead</td>
+                            <td>Free</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 style="margin: 2rem 0 1rem;">Additional Revenue Streams</h3>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-check">💰</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Halcyon Pay Later</div>
+                            <div class="feature-desc">Bunga dari cicilan wedding (3-6-12 bulan) dengan partner bank</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">💰</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Halcyon Insurance</div>
+                            <div class="feature-desc">Komisi dari penjualan asuransi wedding (10-15% dari premi)</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">💰</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Featured Ads</div>
+                            <div class="feature-desc">Vendor bayar untuk premium placement di homepage dan search result</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">💰</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Data Insights</div>
+                            <div class="feature-desc">Market research report untuk vendor besar (anonymized data)</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Legal -->
+            <section id="legal" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Legal Foundation</h1>
+                    <p class="section-desc">Compliance &amp; Perlindungan Hukum</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Step 1</div>
+                        <div class="timeline-title">Pendirian PT Halcyon Wedding Teknologi</div>
+                        <div class="timeline-desc">
+                            <strong>Modal:</strong> Rp 1 Miliar (minimal untuk fintech-like trust)<br>
+                            <strong>Pemegang Saham:</strong> Founder 80%, Investor 20%<br>
+                            <strong>Direksi:</strong> CEO, CTO, CFO<br>
+                            <strong>Komisaris:</strong> 1 orang independent (opsional)
+                        </div>
+                    </div>
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Step 2</div>
+                        <div class="timeline-title">NIB &amp; KBLI Registration</div>
+                        <div class="timeline-desc">
+                            <strong>KBLI Utama:</strong><br>
+                            • 62012 - Aktivitas pemrograman komputer<br>
+                            • 63122 - Portal web dan/atau platform digital<br>
+                            • 82990 - Aktivitas jasa penunjang bisnis lainnya<br><br>
+                            <strong>KBLI Pendukung:</strong><br>
+                            • 73120 - Agensi periklanan<br>
+                            • 74909 - Aktivitas konsultasi lainnya
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Step 3</div>
+                        <div class="timeline-title">Pendaftaran Merek "Halcyon"</div>
+                        <div class="timeline-desc">
+                            <strong>Kelas:</strong><br>
+                            • Kelas 9: Software, aplikasi mobile<br>
+                            • Kelas 35: Advertising, business management<br>
+                            • Kelas 42: IT services, platform development<br>
+                            • Kelas 45: Legal services, wedding planning<br><br>
+                            <strong>Biaya:</strong> ~Rp 7.2 juta untuk 4 kelas
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Step 4</div>
+                        <div class="timeline-title">PSE (Penyelenggara Sistem Elektronik)</div>
+                        <div class="timeline-desc">
+                            <strong>Wajib daftar sebelum launch!</strong><br>
+                            • Domain: halcyon.id, halcyonwedding.com<br>
+                            • Fitur: Marketplace, payment, chat<br>
+                            • Data: Pribadi, pembayaran, lokasi<br><br>
+                            <strong>Proses:</strong> Online di pse.kominfo.go.id, gratis, 7-14 hari.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Step 5</div>
+                        <div class="timeline-title">Payment Gateway Partnership</div>
+                        <div class="timeline-desc">
+                            <strong>MoU dengan:</strong><br>
+                            • Xendit / Midtrans (primary)<br>
+                            • DOKU / iPaymu (backup)<br><br>
+                            <strong>Requirements:</strong><br>
+                            • NIB valid<br>
+                            • Website T&amp;C &amp; Privacy Policy<br>
+                            • Company bank account<br>
+                            • Direktur bertanggung jawab
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Dokumen Legal Wajib</h3>
+                <ul class="checklist" id="legal-docs">
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Terms of Service (Syarat &amp; Ketentuan)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Privacy Policy (Kebijakan Privasi)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Vendor Agreement (Kontrak Vendor)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Escrow Terms (Ketentuan Penitipan Dana)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Refund &amp; Cancellation Policy</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Dispute Resolution Policy</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Intellectual Property Policy</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Data Processing Agreement (DPA)</div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Section: Security -->
+            <section id="security" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Security Architecture</h1>
+                    <p class="section-desc">Keamanan Bank-Grade untuk Halcyon</p>
+                </div>
+
+                <div class="arch-diagram">
+                    <div class="arch-layer" style="background: rgba(239, 68, 68, 0.1); border-color: var(--danger);">
+                        <div class="arch-layer-title" style="color: var(--danger);">Layer 1: Client Security</div>
+                        <div class="arch-components">
+                            <div class="arch-component">Biometric Auth</div>
+                            <div class="arch-component">Certificate Pinning</div>
+                            <div class="arch-component">Anti-Tampering</div>
+                            <div class="arch-component">Root Detection</div>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">🔒 TLS 1.3</div>
+                    <div class="arch-layer" style="background: rgba(245, 158, 11, 0.1); border-color: var(--accent);">
+                        <div class="arch-layer-title" style="color: var(--accent);">Layer 2: Edge Security</div>
+                        <div class="arch-components">
+                            <div class="arch-component">Cloudflare Enterprise</div>
+                            <div class="arch-component">DDoS Protection</div>
+                            <div class="arch-component">Bot Management</div>
+                            <div class="arch-component">WAF Rules</div>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">⬇️</div>
+                    <div class="arch-layer" style="background: rgba(59, 130, 246, 0.1); border-color: var(--info);">
+                        <div class="arch-layer-title" style="color: var(--info);">Layer 3: API Gateway</div>
+                        <div class="arch-components">
+                            <div class="arch-component">Auth0 / Cognito</div>
+                            <div class="arch-component">JWT + MFA</div>
+                            <div class="arch-component">Rate Limiting</div>
+                            <div class="arch-component">Request Validation</div>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">⬇️</div>
+                    <div class="arch-layer" style="background: rgba(16, 185, 129, 0.1); border-color: var(--success);">
+                        <div class="arch-layer-title" style="color: var(--success);">Layer 4: Microservices</div>
+                        <div class="arch-components">
+                            <div class="arch-component">User Service</div>
+                            <div class="arch-component">Booking Service</div>
+                            <div class="arch-component">Payment/Escrow</div>
+                            <div class="arch-component">Notification</div>
+                            <div class="arch-component">AI Matching</div>
+                        </div>
+                    </div>
+                    <div class="arch-arrow">⬇️</div>
+                    <div class="arch-layer" style="background: rgba(139, 92, 246, 0.1); border-color: var(--primary);">
+                        <div class="arch-layer-title" style="color: var(--primary);">Layer 5: Data Security</div>
+                        <div class="arch-components">
+                            <div class="arch-component">PostgreSQL (Encrypted)</div>
+                            <div class="arch-component">Redis Cluster</div>
+                            <div class="arch-component">S3 + CloudFront</div>
+                            <div class="arch-component">AWS KMS</div>
+                            <div class="arch-component">Backup Vault</div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Security Certifications Target</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">🛡️</div>
+                        <div class="card-title">ISO 27001</div>
+                        <div class="card-text">
+                            Information Security Management System. Target: Year 2 setelah launch. Estimasi biaya: Rp 150-300 juta.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">💳</div>
+                        <div class="card-title">PCI DSS Level 1</div>
+                        <div class="card-text">
+                            Payment Card Industry Data Security Standard. Wajib jika menyimpan data kartu (tokenization memudahkan compliance).
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🇮🇩</div>
+                        <div class="card-title">ISO 27017 (Cloud)</div>
+                        <div class="card-text">
+                            Cloud-specific security controls. Penting untuk infrastructure AWS/Google Cloud.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🔍</div>
+                        <div class="card-title">Penetration Testing</div>
+                        <div class="card-text">
+                            Tahunan oleh vendor certified (CISSP/OSCP). Scope: Web, Mobile, API, Infrastructure. Biaya: Rp 50-150 juta.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Workflow -->
+            <section id="workflow" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Alur Kerja Sistem</h1>
+                    <p class="section-desc">End-to-End Workflow Halcyon</p>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Journey Klien (Calon Pengantin)</h3>
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">1. Discovery</div>
+                        <div class="timeline-title">Cari &amp; Jelajahi</div>
+                        <div class="timeline-desc">
+                            • Input budget, tanggal, lokasi, tema<br>
+                            • AI matching rekomendasikan vendor<br>
+                            • Browse portofolio dengan VR preview<br>
+                            • Compare vendor side-by-side<br>
+                            • Baca review terverifikasi
+                        </div>
+                    </div>
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">2. Inquiry</div>
+                        <div class="timeline-title">Kontak Vendor</div>
+                        <div class="timeline-desc">
+                            • Chat in-app dengan template pertanyaan<br>
+                            • Request custom quotation<br>
+                            • Schedule meeting/video call<br>
+                            • Site visit booking (untuk venue)<br>
+                            • Terima proposal digital
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">3. Booking</div>
+                        <div class="timeline-title">Deal &amp; Kontrak</div>
+                        <div class="timeline-desc">
+                            • Negosiasi harga &amp; package<br>
+                            • E-sign kontrak digital<br>
+                            • Setup milestone pembayaran<br>
+                            • Bayar booking fee (10-20%) ke escrow<br>
+                            • Vendor confirm availability
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">4. Preparation</div>
+                        <div class="timeline-title">Persiapan</div>
+                        <div class="timeline-desc">
+                            • Bayar DP bertahap (termasuk ke escrow)<br>
+                            • Finalisasi detail (timeline, tema, dll)<br>
+                            • Upload referensi &amp; inspirasi<br>
+                            • Koordinasi via app &amp; meeting<br>
+                            • Wedding checklist progress tracking
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">5. Execution</div>
+                        <div class="timeline-title">Hari-H</div>
+                        <div class="timeline-desc">
+                            • Real-time coordination via app<br>
+                            • Emergency SOS jika ada masalah<br>
+                            • Live update ke tamu undangan<br>
+                            • Same-day edit upload (jika ada)<br>
+                            • Vendor check-in/check-out tracking
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">6. Completion</div>
+                        <div class="timeline-title">Post-Event</div>
+                        <div class="timeline-desc">
+                            • Review &amp; rating vendor<br>
+                            • Terima final deliverables (foto/video)<br>
+                            • Approve milestone final<br>
+                            • Escrow release ke vendor<br>
+                            • Download invoice &amp; sertifikat garansi
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Journey Vendor</h3>
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">1. Onboarding</div>
+                        <div class="timeline-title">Registrasi &amp; Verifikasi</div>
+                        <div class="timeline-desc">
+                            • Daftar &amp; upload dokumen legal<br>
+                            • Verifikasi tier (Bronze-Silver-Gold-Platinum)<br>
+                            • Buat profile &amp; upload portofolio<br>
+                            • Training platform &amp; SOP<br>
+                            • Aktivasi akun &amp; dashboard
+                        </div>
+                    </div>
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">2. Lead Generation</div>
+                        <div class="timeline-title">Dapat Inquiry</div>
+                        <div class="timeline-desc">
+                            • Terima lead matching dari AI<br>
+                            • Respon inquiry dalam SLA (1-24 jam)<br>
+                            • Kirim quotation &amp; proposal<br>
+                            • Negosiasi via chat/call<br>
+                            • Follow up dengan template
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">3. Conversion</div>
+                        <div class="timeline-title">Closing Deal</div>
+                        <div class="timeline-desc">
+                            • Finalisasi scope of work<br>
+                            • E-sign kontrak digital<br>
+                            • Terima booking fee notification<br>
+                            • Confirm booking di calendar<br>
+                            • Mulai persiapan project
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">4. Delivery</div>
+                        <div class="timeline-title">Pengerjaan &amp; Delivery</div>
+                        <div class="timeline-desc">
+                            • Update progress ke klien via app<br>
+                            • Request milestone payment release<br>
+                            • Upload deliverables (foto/video/doc)<br>
+                            • Handle revisi jika ada<br>
+                            • Final approval dari klien
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">5. Payment</div>
+                        <div class="timeline-title">Pencairan Dana</div>
+                        <div class="timeline-desc">
+                            • Escrow release ke rekening vendor<br>
+                            • Potongan komisi otomatis<br>
+                            • Download invoice &amp; tax slip<br>
+                            • Terima review &amp; rating<br>
+                            • Naik tier jika performa baik
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Dispute -->
+            <section id="dispute" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Penyelesaian Sengketa</h1>
+                    <p class="section-desc">Sistem Resolusi Konflik Halcyon</p>
+                </div>
+
+                <div class="highlight-box warning">
+                    <strong>⚖️ Prinsip:</strong> Fair resolution untuk kedua belah pihak. Mediasi sebagai prioritas, arbitration sebagai backup, litigasi sebagai last resort.
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Tahapan Penyelesaian</h3>
+                <div class="escrow-flow">
+                    <div class="escrow-step">
+                        <div class="escrow-number">1</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Negotiation</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Klien &amp; vendor diskusi langsung</div>
+                    </div>
+                    <div class="escrow-arrow">→</div>
+                    <div class="escrow-step">
+                        <div class="escrow-number">2</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Mediation</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Facilitator Halcyon (3 hari)</div>
+                    </div>
+                    <div class="escrow-arrow">→</div>
+                    <div class="escrow-step">
+                        <div class="escrow-number">3</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Arbitration</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Panel independent (7 hari)</div>
+                    </div>
+                    <div class="escrow-arrow">→</div>
+                    <div class="escrow-step">
+                        <div class="escrow-number">4</div>
+                        <div style="font-weight: 600; margin-bottom: 0.5rem;">Resolution</div>
+                        <div style="font-size: 0.875rem; color: var(--text-muted);">Binding decision &amp; payout</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Kategori Sengketa &amp; Penanganan</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">❌</div>
+                        <div class="card-title">Vendor No-Show</div>
+                        <div class="card-text">
+                            <strong>Resolusi:</strong> Full refund 100% + kompensasi Rp 5-10 juta. Vendor banned permanen. Backup vendor activation jika memungkinkan.
+                        </div>
+                        <span class="card-tag urgent">Critical</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📉</div>
+                        <div class="card-title">Kualitas Tidak Sesuai</div>
+                        <div class="card-text">
+                            <strong>Resolusi:</strong> Mediasi untuk revisi. Jika tidak mungkin: partial refund 20-50% tergantung severity. Evidence berupa foto/video wajib.
+                        </div>
+                        <span class="card-tag important">Common</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⏰</div>
+                        <div class="card-title">Keterlambatan Delivery</div>
+                        <div class="card-text">
+                            <strong>Resolusi:</strong> Late fee potongan 5-10% per minggu keterlambatan. Maksimum 30% atau cancel dengan full refund.
+                        </div>
+                        <span class="card-tag important">Common</span>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">💔</div>
+                        <div class="card-title">Pembatalan Pernikahan</div>
+                        <div class="card-text">
+                            <strong>Resolusi:</strong> Force majeure clause. Refund 70-80% jika cancel &gt;3 bulan, 50% jika 1-3 bulan, 0% jika &lt;1 bulan (kecuali asuransi).
+                        </div>
+                        <span class="card-tag">Policy</span>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Arbitration Committee</h3>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-check">👨‍⚖️</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Legal Expert</div>
+                            <div class="feature-desc">Pengacara spesialis hukum kontrak dan UU ITE</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">💼</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Industry Expert</div>
+                            <div class="feature-desc">Wedding planner senior dengan 10+ tahun pengalaman</div>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">💻</div>
+                        <div class="feature-text">
+                            <div class="feature-title">Technical Expert</div>
+                            <div class="feature-desc">CTO Halcyon untuk evidence digital forensics</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Timeline -->
+            <section id="timeline" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Timeline &amp; Budget</h1>
+                    <p class="section-desc">Roadmap Development Halcyon</p>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Development Timeline (6 Bulan)</h3>
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Month 1</div>
+                        <div class="timeline-title">Foundation &amp; Legal</div>
+                        <div class="timeline-desc">
+                            • Pendirian PT &amp; NIB<br>
+                            • Pendaftaran merek &amp; PSE<br>
+                            • Finalisasi PRD &amp; UI/UX design<br>
+                            • Setup cloud infrastructure<br>
+                            • Hiring core team (5-7 orang)
+                        </div>
+                    </div>
+                    <div class="timeline-item completed">
+                        <div class="timeline-date">Month 2</div>
+                        <div class="timeline-title">MVP Development</div>
+                        <div class="timeline-desc">
+                            • Backend API development<br>
+                            • Database design &amp; setup<br>
+                            • Mobile app (React Native) - basic features<br>
+                            • Vendor dashboard (web)<br>
+                            • Payment gateway integration
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Month 3</div>
+                        <div class="timeline-title">Feature Completion</div>
+                        <div class="timeline-desc">
+                            • Chat &amp; notification system<br>
+                            • Escrow logic implementation<br>
+                            • AI matching algorithm v1<br>
+                            • Admin dashboard<br>
+                            • Security implementation (MFA, encryption)
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Month 4</div>
+                        <div class="timeline-title">Testing &amp; QA</div>
+                        <div class="timeline-desc">
+                            • Internal testing<br>
+                            • Closed beta (50 users)<br>
+                            • Security audit &amp; penetration testing<br>
+                            • Performance optimization<br>
+                            • Bug fixing &amp; refinement
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Month 5</div>
+                        <div class="timeline-title">Vendor Onboarding</div>
+                        <div class="timeline-desc">
+                            • Recruit 100+ vendor partners<br>
+                            • Verifikasi &amp; tiering<br>
+                            • Content creation (portofolio upload)<br>
+                            • Training vendor<br>
+                            • Soft launch (Jakarta area only)
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Month 6</div>
+                        <div class="timeline-title">Public Launch</div>
+                        <div class="timeline-desc">
+                            • Marketing campaign<br>
+                            • Grand launch event<br>
+                            • PR &amp; media coverage<br>
+                            • Monitor &amp; iterate<br>
+                            • Plan expansion to 5 cities
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem;">Budget Estimasi</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th>Item</th>
+                            <th>Estimasi Biaya</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4">Legal &amp; Admin</td>
+                            <td>Pendirian PT (Notaris, Kemenkumham)</td>
+                            <td>Rp 15-25 juta</td>
+                        </tr>
+                        <tr>
+                            <td>Pendaftaran Merek (4 kelas)</td>
+                            <td>Rp 7-10 juta</td>
+                        </tr>
+                        <tr>
+                            <td>Konsultan Hukit &amp; Compliance</td>
+                            <td>Rp 30-50 juta</td>
+                        </tr>
+                        <tr>
+                            <td>Office &amp; Operational Setup</td>
+                            <td>Rp 50-100 juta</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3">Technology</td>
+                            <td>Development Team (6 bulan, 7 orang)</td>
+                            <td>Rp 800 juta - 1.2 M</td>
+                        </tr>
+                        <tr>
+                            <td>Cloud Infrastructure (AWS)</td>
+                            <td>Rp 50-100 juta/bulan</td>
+                        </tr>
+                        <tr>
+                            <td>Security Audit &amp; Pentest</td>
+                            <td>Rp 100-200 juta</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Business</td>
+                            <td>Vendor Acquisition &amp; Marketing</td>
+                            <td>Rp 200-500 juta</td>
+                        </tr>
+                        <tr>
+                            <td>Working Capital (Escrow float)</td>
+                            <td>Rp 500 juta - 1 M</td>
+                        </tr>
+                        <tr style="background: var(--surface-light); font-weight: bold;">
+                            <td colspan="2">TOTAL ESTIMASI (6 bulan)</td>
+                            <td>Rp 2.5 - 4.5 Miliar</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight-box success">
+                    <strong>💡 Funding Strategy:</strong> Seed round Rp 5-10 Miliar untuk 18-month runway. Target break-even month 12 dengan 500+ transaksi/bulan.
+                </div>
+            </section>
+
+            <!-- Section: Checklist -->
+            <section id="checklist" class="content-section">
+                <div class="section-header">
+                    <h1 class="section-title">Pre-Launch Checklist</h1>
+                    <p class="section-desc">Final Check Sebelum Go-Live</p>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 0%;" id="checklist-progress"></div>
+                </div>
+                <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">
+                    Completion: <span id="checklist-percent">0%</span>
+                </p>
+
+                <h3 style="margin: 2rem 0 1rem;">Legal &amp; Compliance</h3>
+                <ul class="checklist" id="prelaunch-legal">
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">PT Halcyon Wedding Teknologi terdaftar</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">NIB aktif dengan KBLI lengkap</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">PSE Kominfo terdaftar</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Merek dagang terdaftar (proses)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Privacy Policy &amp; ToS final review oleh pengacara</div>
+                    </li>
+                </ul>
+
+                <h3 style="margin: 2rem 0 1rem;">Technology &amp; Security</h3>
+                <ul class="checklist" id="prelaunch-tech">
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">SSL Certificate (EV SSL)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Penetration testing selesai &amp; remediated</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Disaster recovery plan tested</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Backup system automated &amp; verified</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Payment gateway integration tested (sandbox &amp; live)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Escrow logic tested dengan berbagai skenario</div>
+                    </li>
+                </ul>
+
+                <h3 style="margin: 2rem 0 1rem;">Operational</h3>
+                <ul class="checklist" id="prelaunch-ops">
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Minimum 50 vendor terverifikasi (mix tier)</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Customer service team hired &amp; trained</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Dispute resolution SOP documented</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Emergency response team (24/7) ready</div>
+                    </li>
+                    <li class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-text">Marketing campaign materials ready</div>
+                    </li>
+                </ul>
+
+                <div class="highlight-box" id="launch-ready" style="display: none;">
+                    <strong>🚀 Ready to Launch!</strong> Semua checklist telah selesai. Halcyon Management siap untuk go-live!
+                </div>
+            </section>
+        </main>
+    </div>
+
+    
+
+
+</body></html>
+------MultipartBoundary--7btxaPCg311TQNCpMPY3ODEMtPj5sR0au8WJn8x3wa----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-cfe48126-356c-4c8e-879f-cfaf27ade85e@mhtml.blink
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; }
+
+:root { --primary: #8b5cf6; --primary-dark: #7c3aed; --secondary: #ec4899; --accent: #f59e0b; --gold: #ffd700; --bg: #0f0f1a; --surface: #1a1a2e; --surface-light: #252542; --text: #f8fafc; --text-muted: #94a3b8; --success: #10b981; --warning: #f59e0b; --danger: #ef4444; --info: #3b82f6; --glass: rgba(255, 255, 255, 0.05); }
+
+body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+
+.bg-animation { position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; z-index: -1; overflow: hidden; background: linear-gradient(135deg, rgb(15, 15, 26) 0%, rgb(26, 26, 46) 50%, rgb(15, 15, 26) 100%); }
+
+.bg-animation::before { content: ""; position: absolute; width: 200%; height: 200%; background: radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(236, 72, 153, 0.15) 0%, transparent 50%), radial-gradient(circle at 40% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%); animation: 20s ease-in-out 0s infinite normal none running float; }
+
+@keyframes float { 
+  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+  33% { transform: translate(30px, -30px) rotate(120deg); }
+  66% { transform: translate(-20px, 20px) rotate(240deg); }
+}
+
+.container { display: flex; min-height: 100vh; }
+
+.sidebar { width: 320px; background: rgba(26, 26, 46, 0.98); backdrop-filter: blur(20px); border-right: 1px solid var(--surface-light); position: fixed; height: 100vh; overflow-y: auto; z-index: 100; transition: transform 0.3s; }
+
+.sidebar-header { padding: 2rem; border-bottom: 1px solid var(--surface-light); text-align: center; background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(236, 72, 153, 0.2)); }
+
+.logo { font-size: 1.75rem; font-weight: bold; background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin: ; background-color: ; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.5rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+
+.sidebar-subtitle { font-size: 0.875rem; color: var(--text-muted); font-style: italic; }
+
+.nav-menu { padding: 1rem 0px; }
+
+.nav-item { margin: 0.25rem 1rem; }
+
+.nav-link { display: flex; align-items: center; padding: 0.875rem 1rem; color: var(--text-muted); text-decoration: none; border-radius: 0.5rem; transition: 0.3s; cursor: pointer; border: none; background: none; width: 100%; font-size: 0.9rem; text-align: left; }
+
+.nav-link:hover, .nav-link.active { background: var(--surface-light); color: var(--text); transform: translateX(5px); }
+
+.nav-link.active { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; box-shadow: rgba(139, 92, 246, 0.4) 0px 4px 15px; }
+
+.nav-icon { width: 24px; height: 24px; margin-right: 0.75rem; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+
+.nav-section { padding: 0.5rem 1.5rem; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); margin-top: 1.5rem; font-weight: 700; }
+
+.main-content { margin-left: 320px; flex: 1 1 0%; padding: 2rem; max-width: 1400px; }
+
+.content-section { display: none; animation: 0.5s ease 0s 1 normal none running fadeIn; }
+
+.content-section.active { display: block; }
+
+@keyframes fadeIn { 
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+.section-header { margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 2px solid var(--surface-light); position: relative; }
+
+.section-header::after { content: ""; position: absolute; bottom: -2px; left: 0px; width: 100px; height: 2px; background: linear-gradient(90deg, var(--gold), var(--secondary)); }
+
+.section-title { font-size: 2.5rem; font-weight: bold; margin-bottom: 0.5rem; background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin: ; background-color: ; background-clip: text; -webkit-text-fill-color: transparent; }
+
+.section-desc { color: var(--text-muted); font-size: 1.1rem; }
+
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
+
+.card { background: var(--glass); backdrop-filter: blur(10px); border-radius: 1rem; padding: 1.5rem; border: 1px solid var(--surface-light); transition: 0.3s; position: relative; overflow: hidden; }
+
+.card::before { content: ""; position: absolute; top: 0px; left: 0px; width: 100%; height: 4px; background: linear-gradient(90deg, var(--gold), var(--secondary), var(--primary)); transform: scaleX(0); transition: transform 0.3s; }
+
+.card:hover { transform: translateY(-5px); border-color: var(--primary); box-shadow: rgba(139, 92, 246, 0.2) 0px 20px 40px; }
+
+.card:hover::before { transform: scaleX(1); }
+
+.card-icon { width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 1.75rem; margin-bottom: 1rem; box-shadow: rgba(139, 92, 246, 0.3) 0px 8px 20px; }
+
+.card-title { font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem; color: var(--text); }
+
+.card-text { color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; }
+
+.card-tag { display: inline-block; padding: 0.35rem 0.875rem; background: var(--surface-light); border-radius: 9999px; font-size: 0.75rem; margin-top: 1rem; margin-right: 0.5rem; color: var(--text-muted); font-weight: 600; border: 1px solid transparent; }
+
+.card-tag.urgent { background: rgba(239, 68, 68, 0.15); color: var(--danger); border-color: rgba(239, 68, 68, 0.3); }
+
+.card-tag.important { background: rgba(245, 158, 11, 0.15); color: var(--accent); border-color: rgba(245, 158, 11, 0.3); }
+
+.card-tag.done { background: rgba(16, 185, 129, 0.15); color: var(--success); border-color: rgba(16, 185, 129, 0.3); }
+
+.card-tag.gold { background: rgba(255, 215, 0, 0.15); color: var(--gold); border-color: rgba(255, 215, 0, 0.3); }
+
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1.5rem 0px; }
+
+.service-card { background: var(--surface); border-radius: 1rem; padding: 1.25rem; border: 1px solid var(--surface-light); transition: 0.3s; cursor: pointer; }
+
+.service-card:hover { transform: scale(1.02); border-color: var(--gold); box-shadow: rgba(255, 215, 0, 0.1) 0px 10px 30px; }
+
+.service-icon { font-size: 2rem; margin-bottom: 0.75rem; }
+
+.service-name { font-weight: 600; margin-bottom: 0.25rem; }
+
+.service-desc { font-size: 0.85rem; color: var(--text-muted); }
+
+.service-price { margin-top: 0.75rem; font-size: 0.875rem; color: var(--gold); font-weight: 600; }
+
+.interactive-list { list-style: none; }
+
+.interactive-item { background: var(--surface); border: 1px solid var(--surface-light); border-radius: 0.75rem; margin-bottom: 1rem; overflow: hidden; transition: 0.3s; }
+
+.interactive-item:hover { border-color: var(--primary); }
+
+.item-header { padding: 1.25rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: transparent; border: none; width: 100%; color: var(--text); font-size: 1rem; font-weight: 600; text-align: left; }
+
+.item-header:hover { background: rgba(139, 92, 246, 0.1); }
+
+.item-icon { transition: transform 0.3s; font-size: 1.25rem; color: var(--gold); }
+
+.interactive-item.expanded .item-icon { transform: rotate(180deg); }
+
+.item-content { max-height: 0px; overflow: hidden; transition: max-height 0.3s, padding 0.3s; padding: 0px 1.25rem; }
+
+.interactive-item.expanded .item-content { max-height: 3000px; padding: 0px 1.25rem 1.25rem; }
+
+.item-content-inner { border-top: 1px solid var(--surface-light); padding-top: 1rem; color: var(--text-muted); }
+
+.code-block { background: rgb(13, 17, 23); border: 1px solid rgb(48, 54, 61); border-radius: 0.75rem; padding: 1.25rem; margin: 1rem 0px; overflow-x: auto; font-family: Consolas, Monaco, monospace; font-size: 0.85rem; line-height: 1.6; }
+
+.code-block .comment { color: rgb(139, 148, 158); }
+
+.code-block .keyword { color: rgb(255, 123, 114); }
+
+.code-block .string { color: rgb(165, 214, 255); }
+
+.code-block .function { color: rgb(210, 168, 255); }
+
+.checklist { list-style: none; }
+
+.checklist-item { display: flex; align-items: flex-start; padding: 0.875rem 0px; border-bottom: 1px solid var(--surface-light); }
+
+.checklist-item:last-child { border-bottom: none; }
+
+.checkbox { width: 22px; height: 22px; border: 2px solid var(--surface-light); border-radius: 6px; margin-right: 0.875rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: 0.2s; flex-shrink: 0; margin-top: 2px; }
+
+.checkbox:hover { border-color: var(--primary); }
+
+.checkbox.checked { background: var(--success); border-color: var(--success); }
+
+.checkbox.checked::after { content: "✓"; color: white; font-size: 0.875rem; font-weight: bold; }
+
+.checklist-text { flex: 1 1 0%; }
+
+.checklist-text.completed { text-decoration: line-through; color: var(--text-muted); }
+
+.progress-container { background: var(--surface-light); border-radius: 9999px; height: 10px; margin: 2rem 0px; overflow: hidden; box-shadow: rgba(0, 0, 0, 0.3) 0px 2px 4px inset; }
+
+.progress-bar { height: 100%; background: linear-gradient(90deg, var(--gold), var(--secondary), var(--primary)); border-radius: 9999px; transition: width 0.5s; position: relative; overflow: hidden; }
+
+.progress-bar::after { content: ""; position: absolute; inset: 0px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent); animation: 2s ease 0s infinite normal none running shimmer; }
+
+@keyframes shimmer { 
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.timeline { position: relative; padding-left: 2rem; }
+
+.timeline::before { content: ""; position: absolute; left: 0px; top: 0px; bottom: 0px; width: 2px; background: linear-gradient(180deg, var(--gold), var(--secondary), var(--primary)); }
+
+.timeline-item { position: relative; padding-bottom: 2rem; }
+
+.timeline-item::before { content: ""; position: absolute; left: -2rem; top: 0.25rem; width: 12px; height: 12px; background: var(--surface); border: 2px solid var(--gold); border-radius: 50%; transform: translateX(-5px); }
+
+.timeline-item.completed::before { background: var(--success); border-color: var(--success); }
+
+.timeline-date { font-size: 0.875rem; color: var(--gold); font-weight: 600; margin-bottom: 0.25rem; }
+
+.timeline-title { font-weight: 600; margin-bottom: 0.5rem; color: var(--text); }
+
+.timeline-desc { color: var(--text-muted); font-size: 0.95rem; }
+
+.arch-diagram { background: var(--surface); border-radius: 1rem; padding: 2rem; margin: 2rem 0px; border: 1px solid var(--surface-light); overflow-x: auto; }
+
+.arch-layer { background: rgba(139, 92, 246, 0.1); border: 1px solid var(--primary); border-radius: 0.75rem; padding: 1.5rem; margin-bottom: 1rem; position: relative; }
+
+.arch-layer-title { font-weight: bold; color: var(--primary); margin-bottom: 1rem; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.arch-components { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.arch-component { background: var(--surface-light); padding: 0.75rem 1rem; border-radius: 0.5rem; font-size: 0.875rem; border: 1px solid transparent; transition: 0.3s; }
+
+.arch-component:hover { border-color: var(--secondary); transform: translateY(-2px); }
+
+.arch-arrow { text-align: center; color: var(--text-muted); font-size: 1.5rem; margin: 0.5rem 0px; }
+
+.payment-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin: 1.5rem 0px; }
+
+.payment-method { background: var(--surface); border: 2px solid var(--surface-light); border-radius: 1rem; padding: 1.5rem 1rem; text-align: center; transition: 0.3s; cursor: pointer; }
+
+.payment-method:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: rgba(255, 215, 0, 0.15) 0px 10px 25px; }
+
+.payment-icon { font-size: 2.5rem; margin-bottom: 0.75rem; }
+
+.payment-name { font-weight: 600; font-size: 0.9rem; }
+
+.payment-fee { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem; }
+
+.feature-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin: 1.5rem 0px; }
+
+.feature-item { display: flex; align-items: flex-start; padding: 1rem; background: var(--surface); border-radius: 0.75rem; border: 1px solid var(--surface-light); }
+
+.feature-check { color: var(--success); font-size: 1.25rem; margin-right: 0.75rem; flex-shrink: 0; }
+
+.feature-text { flex: 1 1 0%; }
+
+.feature-title { font-weight: 600; margin-bottom: 0.25rem; }
+
+.feature-desc { font-size: 0.85rem; color: var(--text-muted); }
+
+.tier-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0px; }
+
+.tier-card { background: var(--surface); border-radius: 1rem; padding: 1.5rem; border: 2px solid var(--surface-light); text-align: center; position: relative; overflow: hidden; }
+
+.tier-card.popular { border-color: var(--gold); transform: scale(1.05); }
+
+.tier-badge { position: absolute; top: 0px; right: 0px; background: var(--gold); color: var(--bg); font-size: 0.7rem; font-weight: bold; padding: 0.25rem 0.75rem; border-bottom-left-radius: 0.5rem; }
+
+.tier-name { font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem; }
+
+.tier-commission { font-size: 2rem; font-weight: bold; color: var(--gold); margin: 1rem 0px; }
+
+.tier-features { list-style: none; text-align: left; font-size: 0.875rem; color: var(--text-muted); }
+
+.tier-features li { padding: 0.5rem 0px; border-bottom: 1px solid var(--surface-light); }
+
+.tier-features li::before { content: "✓"; color: var(--success); margin-right: 0.5rem; }
+
+.btn { display: inline-flex; align-items: center; padding: 0.875rem 1.75rem; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border: none; border-radius: 0.5rem; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: 0.3s; text-decoration: none; margin-top: 1rem; box-shadow: rgba(139, 92, 246, 0.4) 0px 4px 15px; }
+
+.btn:hover { transform: translateY(-2px); box-shadow: rgba(139, 92, 246, 0.5) 0px 8px 25px; }
+
+.btn-gold { background: linear-gradient(135deg, var(--gold), #ffed4e); color: var(--bg); box-shadow: rgba(255, 215, 0, 0.4) 0px 4px 15px; }
+
+.btn-gold:hover { box-shadow: rgba(255, 215, 0, 0.5) 0px 8px 25px; }
+
+.btn-secondary { background: var(--surface-light); margin-left: 0.5rem; box-shadow: none; }
+
+.btn-secondary:hover { background: var(--surface); box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 15px; }
+
+.menu-toggle { display: none; position: fixed; top: 1rem; right: 1rem; z-index: 101; background: var(--surface); border: 1px solid var(--surface-light); color: var(--text); padding: 0.75rem; border-radius: 0.5rem; cursor: pointer; font-size: 1.25rem; }
+
+@media (max-width: 768px) {
+  .sidebar { transform: translateX(-100%); }
+  .sidebar.open { transform: translateX(0px); }
+  .main-content { margin-left: 0px; padding: 1rem; }
+  .menu-toggle { display: block; }
+  .section-title { font-size: 1.75rem; }
+  .card-grid { grid-template-columns: 1fr; }
+  .tier-card.popular { transform: scale(1); }
+}
+
+.badge { display: inline-flex; align-items: center; padding: 0.35rem 0.875rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; margin-left: 0.5rem; }
+
+.badge-success { background: rgba(16, 185, 129, 0.15); color: var(--success); border: 1px solid rgba(16, 185, 129, 0.3); }
+
+.badge-warning { background: rgba(245, 158, 11, 0.15); color: var(--accent); border: 1px solid rgba(245, 158, 11, 0.3); }
+
+.badge-danger { background: rgba(239, 68, 68, 0.15); color: var(--danger); border: 1px solid rgba(239, 68, 68, 0.3); }
+
+.data-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0px; background: var(--surface); border-radius: 0.75rem; overflow: hidden; font-size: 0.9rem; }
+
+.data-table th, .data-table td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--surface-light); }
+
+.data-table th { background: var(--surface-light); font-weight: 600; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.05em; color: var(--text-muted); }
+
+.data-table tr:hover { background: rgba(139, 92, 246, 0.05); }
+
+.highlight-box { background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(236, 72, 153, 0.1)); border-left: 4px solid var(--primary); padding: 1.25rem; border-radius: 0px 0.75rem 0.75rem 0px; margin: 1.5rem 0px; }
+
+.highlight-box.warning { border-left-color: var(--accent); background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(239, 68, 68, 0.1)); }
+
+.highlight-box.success { border-left-color: var(--success); background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(59, 130, 246, 0.1)); }
+
+.highlight-box.gold { border-left-color: var(--gold); background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(245, 158, 11, 0.1)); }
+
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0px; }
+
+.stat-card { background: var(--surface); border-radius: 1rem; padding: 1.5rem; text-align: center; border: 1px solid var(--surface-light); }
+
+.stat-value { font-size: 2.5rem; font-weight: bold; background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin: ; background-color: ; background-clip: text; -webkit-text-fill-color: transparent; }
+
+.stat-label { color: var(--text-muted); font-size: 0.875rem; margin-top: 0.5rem; }
+
+.escrow-flow { display: flex; justify-content: space-between; align-items: center; margin: 2rem 0px; flex-wrap: wrap; gap: 1rem; }
+
+.escrow-step { flex: 1 1 0%; min-width: 150px; text-align: center; padding: 1.5rem 1rem; background: var(--surface); border-radius: 1rem; border: 2px solid var(--surface-light); position: relative; }
+
+.escrow-step.active { border-color: var(--gold); background: rgba(255, 215, 0, 0.05); }
+
+.escrow-step.completed { border-color: var(--success); background: rgba(16, 185, 129, 0.05); }
+
+.escrow-number { width: 40px; height: 40px; background: var(--surface-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0px auto 1rem; font-weight: bold; color: var(--text-muted); }
+
+.escrow-step.active .escrow-number { background: var(--gold); color: var(--bg); }
+
+.escrow-step.completed .escrow-number { background: var(--success); color: white; }
+
+.escrow-arrow { color: var(--gold); font-size: 1.5rem; }
+
+@media (max-width: 768px) {
+  .escrow-flow { flex-direction: column; }
+  .escrow-arrow { transform: rotate(90deg); }
+}
+------MultipartBoundary--7btxaPCg311TQNCpMPY3ODEMtPj5sR0au8WJn8x3wa------
